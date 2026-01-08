@@ -1,0 +1,25 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "produto": "God Of War 1",
+      "descricao": "Sony Entertainment",
+      "foto": "GOW1.PNG",
+      "preco": 70
+    },
+    {
+      "id": "2",
+      "produto": "Super Mario Bros",
+      "descricao": "Nintendo",
+      "foto": "SuperMarioBros.PNG",
+      "preco": 119.9
+    },
+    {
+      "id": "3",
+      "produto": "Need For Speed Most Wanted",
+      "descricao": "The GOAT",
+      "foto": "NFSMW.PNG",
+      "preco": 199.9
+    }
+  ]
+}
